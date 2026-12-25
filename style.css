@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #233561;
+    color: white;
+    font-family: inter, sans-serif;
+}
+a {
+    color: white;
+    text-decoration: none;
+}
+h1, h3, h4, .con8, .con13 {
+    font-family: 'Eb Garamon', serif;
+    font-weight: normal;
+}
+h5{
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 1.7;
+}
+.con1, .con2, .con3 {
+    display: flex;
+    align-items: center;
+}
+.con1 {
+    justify-content: space-between;
+    padding: 22px 60px 22px 38px;
+}
+.con2 { gap: 10px; }
+.con2 h2 {
+    font-size: 26px;
+    margin-right: 24px;
+}
+.con4 { width: 26px;}
+.con5 {
+    width: 42px;
+    padding: 11px 0;
+    text-align: center;
+    background: white;
+    color: black;
+}
+.con3 {
+    gap: 45px;
+    font-size: 16px;
+}
+.con3 .con6 { color: #f8cb5c;}
+.con7 { width: 18px;}
+.con8 {
+    background: #f8cb5c;
+    color: #233561;
+    border: none;
+    padding: 18px 48px;
+    font-size: 19px;
+}
