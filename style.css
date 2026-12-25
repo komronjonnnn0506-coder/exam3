@@ -55,3 +55,31 @@ h5{
     padding: 18px 48px;
     font-size: 19px;
 }
+.con9 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 90px 80px 80px 60px;
+}
+.con11 { font-size: 20px; }
+h1 {
+    font-size: 60px;
+    margin: 12px 0 26px;
+}
+.con12 {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+    margin: 40px 0;
+}
+.con13 {
+    font-size: 18px;
+    border-bottom: 1px solid white;
+}
+.con14 {
+    display: flex;
+    gap: 60px;
+}
+.con14 h3 { font-size: 23px; }
+.con15 {width: 42%; }
+h4 b, h3 b { color: #f8cb5c;}
