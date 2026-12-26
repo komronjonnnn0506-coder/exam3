@@ -642,3 +642,80 @@ h1 {
     border: none;
     font-size: 16px;
 }
+
+.con66 {
+    background: #233561;
+    color: #bcc6de;
+    padding: 90px 60px 30px;
+}
+
+.con67 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.con68 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 20px;
+}
+
+.con66 h2,
+.con66 h3 {
+    color: white;
+}
+
+.con69 {
+    width: 24px;
+}
+
+.con70 {
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    text-align: center;
+    border: 1px solid #f8cb5c;
+}
+
+.con71 h3 {
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+.con71 a {
+    display: block;
+    color: #bcc6de;
+    margin-bottom: 17px;
+}
+
+.con72 {
+    display: flex;
+    margin-bottom: 25px;
+}
+
+.con72 h4 {
+    width: 98px;
+    color: white;
+    font-size: 17px;
+}
+
+.con73 {
+    text-align: center;
+    margin-top: 70px;
+}
+.con70{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.con74 { width: 18px; }
+.con70{
+    width: 55px;
+    height: 55px;
+    border: none;
+}
+.con70 .con74 {
+    width: 55px;
+    height: 55px;
+}
