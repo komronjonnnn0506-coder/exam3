@@ -403,12 +403,14 @@ h1 {
     top: 0;
     left: 0;
 }
-.con39{
+
+.con39 {
     position: relative;
     width: 525px;
     height: 615px;
     border: none;
 }
+
 .con39 .con40 {
     position: absolute;
     width: 505px;
@@ -416,6 +418,7 @@ h1 {
     top: 20px;
     left: 20px;
 }
+
 .con39 .con41 {
     position: absolute;
     width: 489px;
@@ -423,40 +426,119 @@ h1 {
     top: 0;
     left: 0;
 }
+
 .con43 {
-  text-align: center;
-  background: #f5f8ff;
-  padding: 100px 60px;
+    text-align: center;
+    background: #f5f8ff;
+    padding: 100px 60px;
 }
-.con43 h2 { font-size: 40px; }
-.con43 h5 { color: #999; }
+
+.con43 h2 {
+    font-size: 40px;
+}
+
+.con43 h5 {
+    color: #999;
+}
+
 .con44 {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 30px;
-  margin: 60px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    margin: 60px 0;
 }
+
 .con45 {
-  width: 48%;
-  background: white;
-  padding: 40px;
-  text-align: left;
+    width: 48%;
+    background: white;
+    padding: 40px;
+    text-align: left;
 }
-.con45 h3 { font-size: 24px; }
-.con45 h5 { margin-top: 15px; }
+
+.con45 h3 {
+    font-size: 24px;
+}
+
+.con45 h5 {
+    margin-top: 15px;
+}
+
 .con46 {
-  display: flex;
-  align-items: center;
-  gap: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
 }
-.con46 h3 { font-size: 22px; margin-top: 15px; }
+
+.con46 h3 {
+    font-size: 22px;
+    margin-top: 15px;
+}
+
 .con47 {
-  background: #f8cb5c;
-  color: #233561;
-  border: none;
-  padding: 28px 100px;
-  margin-bottom: 30px;
-  font-size: 19px;
+    background: #f8cb5c;
+    color: #233561;
+    border: none;
+    padding: 28px 100px;
+    margin-bottom: 30px;
+    font-size: 19px;
 }
-.con48 { color: #233561; }
+
+.con48 {
+    color: #233561;
+}
+
+.con49 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 60px;
+}
+
+.con50 {
+    width: 32%;
+}
+
+.con50 h2 {
+    font-size: 40px;
+}
+
+.con50 h5 {
+    color: #999;
+    line-height: 1.9;
+    margin: 25px 0;
+}
+
+.con50 .con51 {
+    color: #233561;
+    margin: 5px 0;
+}
+
+.con52 {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.con53 {
+    width: 345px;
+    padding: 28px 32px;
+    background: #233561;
+    color: white;
+}
+
+.con54 {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+.con54 img {
+    width: 76px;
+}
+
+.con53 h5 {
+    color: #bcc6de;
+    margin-top: 12px;
+}
