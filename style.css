@@ -3,83 +3,266 @@
     padding: 0;
     box-sizing: border-box;
 }
+
 body {
-    background-color: #233561;
-    color: white;
-    font-family: inter, sans-serif;
+    font-family: Arial, sans-serif;
+    color: #233561;
 }
+
 a {
     color: white;
     text-decoration: none;
 }
-h1, h3, h4, .con8, .con13 {
-    font-family: 'Eb Garamon', serif;
+
+h1,
+h2,
+h3,
+h4,
+.con8,
+.con13,
+.con20 {
+    font-family: Garamond, serif;
     font-weight: normal;
 }
-h5{
+
+h5 {
     font-size: 16px;
     font-weight: normal;
     line-height: 1.7;
 }
-.con1, .con2, .con3 {
+
+b {
+    color: #f8cb5c;
+}
+
+.con26 {
+    background: #233561;
+    color: white;
+}
+
+.con1,
+.con2,
+.con3,
+.con9,
+.con12,
+.con18,
+.con25 {
     display: flex;
     align-items: center;
 }
+
 .con1 {
     justify-content: space-between;
-    padding: 22px 60px 22px 38px;
+    padding: 22px 50px;
 }
-.con2 { gap: 10px; }
-.con2 h2 {
-    font-size: 26px;
-    margin-right: 24px;
+
+.con2 {
+    gap: 10px;
 }
-.con4 { width: 26px;}
+
+.con4 {
+    width: 26px;
+}
+
 .con5 {
-    width: 42px;
-    padding: 11px 0;
+    width: 40px;
+    padding: 10px 0;
     text-align: center;
     background: white;
     color: black;
 }
+
 .con3 {
-    gap: 45px;
-    font-size: 16px;
+    gap: 35px;
 }
-.con3 .con6 { color: #f8cb5c;}
-.con7 { width: 18px;}
+
+.con6 {
+    color: #f8cb5c;
+}
+
+.con7 {
+    width: 18px;
+}
+
 .con8 {
     background: #f8cb5c;
     color: #233561;
     border: none;
-    padding: 18px 48px;
+    padding: 18px 45px;
     font-size: 19px;
 }
+
 .con9 {
-    display: flex;
-    align-items: center;
     justify-content: space-between;
-    padding: 90px 80px 80px 60px;
+    padding: 80px 60px;
 }
-.con11 { font-size: 20px; }
+
+.con10 {
+    width: 50%;
+}
+
+.con11 {
+    font-size: 20px;
+}
+
 h1 {
-    font-size: 60px;
+    font-size: 55px;
     margin: 12px 0 26px;
 }
+
 .con12 {
-    display: flex;
-    align-items: center;
-    gap: 48px;
+    gap: 45px;
     margin: 40px 0;
 }
+
 .con13 {
-    font-size: 18px;
+    font-size: 19px;
     border-bottom: 1px solid white;
 }
+
 .con14 {
     display: flex;
-    gap: 60px;
+    gap: 55px;
 }
-.con14 h3 { font-size: 23px; }
-.con15 {width: 42%; }
-h4 b, h3 b { color: #f8cb5c;}
+
+.con14 h3 {
+    font-size: 23px;
+}
+
+.con15 {
+    width: 40%;
+}
+
+.con16 {
+    text-align: center;
+    padding: 90px 40px;
+}
+
+.con16 h2,
+.con23 h2 {
+    font-size: 40px;
+}
+
+.con17 {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 60px;
+    text-align: left;
+}
+
+.con18 {
+    gap: 28px;
+}
+
+.con18 img {
+    width: 240px;
+}
+
+.con18 h3 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.con19 {
+    color: #f8cb5c;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.con18 h5 {
+    color: #999;
+    margin-bottom: 10px;
+}
+
+.con20 {
+    background: white;
+    color: #233561;
+    border: 2px solid #f8cb5c;
+    padding: 15px 45px;
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+.con21 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #f7f8fc;
+    padding: 120px 40px;
+}
+
+.con22 {
+    border: 8px solid #f8cb5c;
+    width: 440px;
+    height: 540px;
+}
+
+.con22 img {
+    display: block;
+    width: 424px;
+    height: 524px;
+    position: relative;
+    top: -35px;
+    left: -35px;
+}
+
+.con23 {
+    width: 42%;
+}
+
+.con23>h5 {
+    color: #999;
+    margin-top: 25px;
+}
+
+.con24 {
+    display: flex;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.con24 div {
+    border-right: 1px solid #f8cb5c;
+    padding-right: 30px;
+}
+
+.con24 h1 {
+    font-size: 45px;
+    margin: 0;
+}
+
+.con24 h5 {
+    color: #999;
+}
+
+.con25 {
+    gap: 30px;
+    width: 430px;
+    padding: 14px 18px;
+    background: #233561;
+    color: white;
+}
+
+.con25 img {
+    width: 110px;
+}
+
+.con25 h3 {
+    color: #f8cb5c;
+}
+.con2{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.con2 h2 {  margin-right: 30px; }
+.con2 .con5 {
+    width: 42px;
+    height: 42px;
+    line-height: 42px;
+    text-align: center;
+    background: white;
+    color: black;
+    font-weight: bold;
+    padding: 0;
+}
