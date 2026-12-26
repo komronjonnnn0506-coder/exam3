@@ -601,3 +601,44 @@ h1 {
     border-bottom: 2px solid #233561;
     padding-right: 10px;
 }
+
+.con61 {
+    padding: 100px 60px;
+}
+
+.con62 {
+    background: #f8cb5c;
+    text-align: center;
+    padding: 80px 40px 95px;
+    border-radius: 5px;
+    box-shadow: 0 0 15px #ccc;
+}
+
+.con62 h2 {
+    font-size: 38px;
+}
+
+.con62 h5 {
+    margin: 15px 0 40px;
+}
+
+.con63 {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+}
+
+.con64 {
+    width: 545px;
+    padding: 20px 32px;
+    border: none;
+    font-size: 16px;
+}
+
+.con65 {
+    width: 272px;
+    background: #233561;
+    color: white;
+    border: none;
+    font-size: 16px;
+}
