@@ -335,3 +335,91 @@ h1 {
 .con33 {
     width: 45%;
 }
+
+.con34 {
+    text-align: center;
+    padding: 100px 60px;
+}
+
+.con34 h2 {
+    font-size: 40px;
+}
+
+.con35 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 60px;
+}
+
+.con36 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    width: 50%;
+}
+
+.con37 {
+    width: 46%;
+    min-height: 250px;
+    padding: 28px;
+    background: #f5f8ff;
+    text-align: left;
+}
+
+.con37 h3 {
+    font-size: 22px;
+    line-height: 1.4;
+}
+
+.con42 {
+    display: block;
+    width: 46px;
+    height: 46px;
+    margin-bottom: 30px;
+}
+
+.con39 {
+    position: relative;
+    width: 525px;
+    height: 615px;
+}
+
+.con40,
+.con41 {
+    position: absolute;
+}
+
+.con40 {
+    width: 505px;
+    height: 595px;
+    top: 20px;
+    left: 20px;
+}
+
+.con41 {
+    width: 489px;
+    height: 579px;
+    top: 0;
+    left: 0;
+}
+.con39{
+    position: relative;
+    width: 525px;
+    height: 615px;
+    border: none;
+}
+.con39 .con40 {
+    position: absolute;
+    width: 505px;
+    height: 595px;
+    top: 20px;
+    left: 20px;
+}
+.con39 .con41 {
+    position: absolute;
+    width: 489px;
+    height: 579px;
+    top: 0;
+    left: 0;
+}
