@@ -250,12 +250,17 @@ h1 {
 .con25 h3 {
     color: #f8cb5c;
 }
-.con2{
+
+.con2 {
     display: flex;
     align-items: center;
     gap: 10px;
 }
-.con2 h2 {  margin-right: 30px; }
+
+.con2 h2 {
+    margin-right: 30px;
+}
+
 .con2 .con5 {
     width: 42px;
     height: 42px;
@@ -265,4 +270,68 @@ h1 {
     color: black;
     font-weight: bold;
     padding: 0;
+}
+
+.con27 {
+    text-align: center;
+    padding: 100px 60px;
+}
+
+.con27 h2,
+.con31 h2 {
+    font-size: 40px;
+}
+
+.con28 {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.con29 {
+    width: 23%;
+}
+
+.con29 img {
+    height: 90px;
+    margin-bottom: 20px;
+}
+
+.con29 h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.con29 h5 {
+    color: #999;
+}
+
+.con30 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #233561;
+    color: white;
+    padding: 60px;
+}
+
+.con31 {
+    width: 40%;
+}
+
+.con31 h5 {
+    margin: 20px 0 30px;
+}
+
+.con32 {
+    background: #233561;
+    color: white;
+    border: 2px solid #f8cb5c;
+    padding: 16px 45px;
+    font-family: Garamond, serif;
+    font-size: 18px;
+}
+
+.con33 {
+    width: 45%;
 }
